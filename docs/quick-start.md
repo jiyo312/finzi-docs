@@ -96,7 +96,6 @@ FRONTEND_URL=http://localhost:5173
 OAUTH_STATE_SECRET=any-long-random-string
 
 # Optional
-DEFAULT_CURRENCY=PHP
 ALLOW_DATA_RESET=false
 ```
 
